@@ -1,0 +1,8 @@
+target/
+.kb/
+/dist/
+/.vscode/
+/.idea/
+/*.log
+**/*.rs.bk
+Cargo.lock

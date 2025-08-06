@@ -1,0 +1,21 @@
+[package]
+name = "kb"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "kb CLI"
+repository = "https://example.com/rust-cli"
+
+[dependencies]
+kb-core = { path = "../kb-core" }
+clap = { workspace = true, features = ["derive"] }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true, features = ["env-filter"] }
+
+[build-dependencies]
+clap = { workspace = true, features = ["derive"] }
+
+[dev-dependencies]
+assert_cmd = { workspace = true }
+predicates = { workspace = true }

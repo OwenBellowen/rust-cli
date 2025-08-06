@@ -1,0 +1,11 @@
+# Ignore patterns for fixture vault
+# Lines starting with '#' are comments.
+
+# Ignore build artifacts and temporary files
+target/
+**/*.tmp
+**/*.bak
+**/~$*
+
+# Ignore local cache
+.kb/

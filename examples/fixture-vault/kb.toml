@@ -1,0 +1,9 @@
+# Example vault configuration
+
+name = "Fixture Vault"
+format = "human"
+ignore_file = "kb.ignore"
+
+[paths]
+docs = "docs"
+notes = "notes"
